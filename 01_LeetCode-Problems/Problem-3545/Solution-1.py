@@ -1,3 +1,7 @@
+"""
+Minimum Deletions for At Most K Distinct Characters
+
+"""
 class Solution(object):
     def minDeletion(self, s, k):
         d={}
@@ -14,3 +18,10 @@ class Solution(object):
         for i in range(0,len(d)-k):
             c+=a[i][1]
         return c
+
+
+"""
+Time Complexity: O(n log n)
+Space Complexity: O(n)
+
+"""
